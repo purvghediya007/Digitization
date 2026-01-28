@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large files (GitHub will reject these)
+*.zip
+
+# Optional (comment out if you WANT these on GitHub)
+data/
+# models/
+tiles/
